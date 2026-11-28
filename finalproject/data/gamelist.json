@@ -1,0 +1,138 @@
+{   "games": [ 
+        {
+            "gameName": "Colorborn",
+            "gameImage": "images/colorborn-img.webp",
+            "gameError": "Graphics Error",
+            "gameTester": "grandsans_89",
+            "gameErrDescrip": "Several in-game assets will not load",
+            "gameDev": "Void Core Games",
+            "isFixed": "Yes"
+        },
+        {
+            "gameName": "Pirate Tape Adventures",
+            "gameImage": "images/pirate-tape-adventure-img.webp",
+            "gameError": "Run Time Error",
+            "gameTester": "master_papyrus03",
+            "gameErrDescrip": "Game crashes when entering several ocean caves",
+            "gameDev": "Seven Time",
+            "isFixed": "No"
+        },
+        {
+            "gameName": "Monster Bash",
+            "gameImage": "iamges/monster-bash-img.webp",
+            "gameError": "Gameplay Error",
+            "gameTester": "jeff_the_land_shark45",
+            "gameErrDescrip": "Several moves of both player and enemy do not activate when the button is pressed",
+            "gameDev": "Seven Time",
+            "isFixed": "Yes"
+        },
+        {
+            "gameName": "Wolf Story",
+            "gameImage": "images/wolf-story-img.webp",
+            "gameError": "Run Time Error",
+            "gameTester": "grandsans_89",
+            "gameErrDescrip": "Game crashes or slows in multiple areas",
+            "gameDev": "Blackstone Games",
+            "isFixed": "Yes"
+        },
+        {
+            "gameName": "End of R'lyeh",
+            "gameImage": "images/end-of-rlyeh.webp",
+            "gameError": "Graphics Error",
+            "gameTester": "master_papyrus03",
+            "gameErrDescrip": "main player assets will not load",
+            "gameDev": "Horrible Phobia Games",
+            "isFixed": "No"
+        },
+        {
+            "gameName": "Lo Fi Adventure",
+            "gameImage": "images/lo-fi-adventure-img.webp",
+            "gameError": "Gameplay Error",
+            "gameTester": "jeff_the_land_shark45",
+            "gameErrDescrip": "Game freezes when trying to play one of it's minigames",
+            "gameDev": "Void Core Games",
+            "isFixed": "No"
+        },
+        {
+            "gameName": "Monkey Time",
+            "gameImage": "images/monkey-time-img.webp",
+            "gameError": "Graphics Error",
+            "gameTester": "jeff_the_land_shark45",
+            "gameErrDescrip": "world assets partically load and unload during gameplay",
+            "gameDev": "Void Core Games",
+            "isFixed": "Yes"
+        },
+        {
+            "gameName": "Spell Cassette Wizard",
+            "gameImage": "images/spell-cassette-wizard-img.webp",
+            "gameError": "Run Time Error",
+            "gameTester": "master_papyrus03",
+            "gameErrDescrip": "Crashes when ever spells are used",
+            "gameDev": "Horrible Phobia Games",
+            "isFixed": "No"
+        },
+        {
+            "gameName": "Alien Shores",
+            "gameImage": "images/alien-shores-img.webp",
+            "gameError": "Graphics Error",
+            "gameTester": "grandsans_89",
+            "gameErrDescrip": "Fish sprites will not load either on ship or in ocean",
+            "gameDev": "Seven Time",
+            "isFixed": "No"
+        },
+        {
+            "gameName": "Time Kepper's Cat",
+            "gameImage": "images/time-keepers-cat-img.webp",
+            "gameError": "Gameplay Error",
+            "gameTester": "grandsans_89",
+            "gameErrDescrip": "Game slows constantly in many areas",
+            "gameDev": "Seven Time",
+            "isFixed": "Yes"
+        },
+        {
+            "gameName": "Robo Builders",
+            "gameImage": "images/robo-builders-img.webp",
+            "gameError": "Run Time Error",
+            "gameTester": "jeff_the_land_shark45",
+            "gameErrDescrip": "Crashes occur when ever prestige tree is opened",
+            "gameDev": "Horrible Phobia Games",
+            "isFixed": "No"
+        },
+        {
+            "gameName": "Store Restorer",
+            "gameImage": "images/store-restorer-img.webp",
+            "gameError": "Gameplay Error",
+            "gameTester": "master_papyrus03",
+            "gameErrDescrip": "Several menus will not open when selected",
+            "gameDev": "Void Core Games",
+            "isFixed": "Yes"
+        },
+        {
+            "gameName": "Lazy Raccoon Simulator",
+            "gameImage": "images/lazy-raccoon-sim-img.webp",
+            "gameError": "Graphics Error",
+            "gameTester": "undying_master56",
+            "gameErrDescrip": "Background textures will not load",
+            "gameDev": "Seven Time",
+            "isFixed": "No"
+        },
+        {
+            "gameName": "Dull Life Story",
+            "gameImage": "images/dull-life-story-img.webp",
+            "gameError": "Gameplay Error",
+            "gameTester": "undying_master56",
+            "gameErrDescrip": "Story text-boxes will not appear even when manually changed to force appearance",
+            "gameDev": "Void Core Games",
+            "isFixed": "No"
+        },
+        {
+            "gameName": "Shark Stopper",
+            "gameImage": "images/shark-stopper-img.webp",
+            "gameError": "Graphics Error",
+            "gameTester": "undying_master56",
+            "gameErrDescrip": "Main enemy sprites remain unloaded even when in range of player",
+            "gameDev": "Horrible Phobia Games",
+            "isFixed": "No"
+        }
+    ]
+}
