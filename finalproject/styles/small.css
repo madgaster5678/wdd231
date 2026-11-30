@@ -1,0 +1,111 @@
+:root {
+    --header-font: "BBH Bogle", sans-serif;
+    --body-font: "DM Sans", sans-serif;
+    --header-color: #339989;
+    --body-color: #2b2c28;
+    --body-text-color: #fffafb;
+    --header-text-color: #131515;
+    --dialog-color: #7de2d1;
+}
+
+/**SHARED**/
+
+* {
+    margin: 10px;
+    padding: 10px;
+}
+
+body {
+    font-family: var(--body-font);
+    background-color: var(--body-color);
+}
+
+header {
+    display: grid;
+    grid-template-columns: 24px auto 44px;
+}
+
+header span {
+    padding: 2rem;
+}
+
+header, footer {
+    background-color: var(--header-color);
+    color: var(--header-text-color);
+    font-family: var(--header-font);
+    font-size: larger;
+    padding: 10px;
+    margin: 10px;
+}
+
+footer {
+    text-align: center;
+}
+
+footer a {
+    color: var(--header-text-color);
+    text-decoration: none;
+}
+
+footer a:hover {
+    background-color: var(--dialog-color);
+    color: var(--body-text-color);
+}
+
+header img {
+    width: 48px;
+    height: auto;
+}
+
+/*NAVIGATION*/
+.navigation {
+    display: none;
+}
+
+.navigation.show {
+    display: block;
+}
+
+.navigation ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navigation a {
+    display: block;
+    padding: 10px;
+    color: var(--body-text-color);
+    text-decoration: none;
+    border-bottom: solid 1px var(--body-text-color);
+}
+
+.navigation li.current {
+    background-color: var(--header-color);
+}
+
+.navigation a:hover {
+    background-color: var(--body-text-color);
+    color: var(--header-text-color);
+}
+
+.hamburger {
+    background: none;
+    border: none;
+    font-size: 2rem;
+    color: var(--header-text-color);
+    cursor: pointer;
+    font-family: var(--header-font);
+}
+
+.hamburger::before {
+    content: "\2630";
+}
+
+.hamburger.show::before {
+    content: "\00D7";
+}
+
+/**HOME**/
+/**ABOUT**/
+/**JOIN**/
