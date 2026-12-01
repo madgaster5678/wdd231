@@ -9,15 +9,11 @@
 }
 
 /**SHARED**/
-
-* {
-    margin: 10px;
-    padding: 10px;
-}
-
 body {
     font-family: var(--body-font);
     background-color: var(--body-color);
+    margin: 10px;
+    padding: 10px;
 }
 
 header {
@@ -36,6 +32,7 @@ header, footer {
     font-size: larger;
     padding: 10px;
     margin: 10px;
+    border-radius: 6px;
 }
 
 footer {
@@ -55,6 +52,13 @@ footer a:hover {
 header img {
     width: 48px;
     height: auto;
+}
+
+h2 {
+    background-color: var(--dialog-color);
+    margin: 10px;
+    padding: 10px;
+    border-radius: 6px;
 }
 
 /*NAVIGATION*/
@@ -107,5 +111,76 @@ header img {
 }
 
 /**HOME**/
+.hero {
+    position: relative;
+}
+.hero img {
+    width: 100%;
+}
+
+.hero h1, .hero p {
+    background-color: var(--dialog-color);
+    padding: 10px;
+    margin: 10px;
+    border-radius: 6px;
+}
+
+.game-api article {
+    background-color: var(--body-text-color);
+    margin: 10px;
+    padding: 10px;
+    border: solid 3px var(--header-color);
+    border-radius: 6px;
+}
+
+.game-api article h3 {
+    text-align: center;
+    font-size: larger;
+}
+
+.game-api article p:nth-child(n + 3) {
+    border-bottom: solid 3px var(--header-color);
+}
+
+.cta {
+    background-color: var(--dialog-color);
+    border: solid 3px var(--body-text-color);
+    border-radius: 6px;
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+}
+
+.cta a {
+    text-decoration: none;
+    color: var(--header-text-color);
+}
+
+.cta a:hover {
+    background-color: var(--header-text-color);
+    color: var(--body-text-color);
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.spotlight article {
+    margin: 10px;
+    padding: 10px;
+    background-color: var(--dialog-color);
+    text-align: center;
+    border: solid 3px var(--body-text-color);
+    border-radius: 6px;
+}
+
+.spotlight h2 {
+    text-align: center;
+}
+
+.spotlight article h3 {
+    background-color: var(--header-color);
+    color: var(--header-text-color);
+    margin: 10px;
+    padding: 10px;
+}
 /**ABOUT**/
 /**JOIN**/

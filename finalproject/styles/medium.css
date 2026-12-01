@@ -1,0 +1,10 @@
+@media screen and (min-width: 641px) and (max-width: 1024px) {
+    main.home {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .home .hero, .home .game-api {
+        grid-column: 1/3;
+    }
+}

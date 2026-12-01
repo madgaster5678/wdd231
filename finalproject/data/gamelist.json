@@ -19,7 +19,7 @@
         },
         {
             "gameName": "Monster Bash",
-            "gameImage": "iamges/monster-bash-img.webp",
+            "gameImage": "images/monster-bash-img.webp",
             "gameError": "Gameplay Error",
             "gameTester": "jeff_the_land_shark45",
             "gameErrDescrip": "Several moves of both player and enemy do not activate when the button is pressed",
