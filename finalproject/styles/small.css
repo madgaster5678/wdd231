@@ -54,7 +54,7 @@ header img {
     height: auto;
 }
 
-h2 {
+h2, h1 {
     background-color: var(--dialog-color);
     margin: 10px;
     padding: 10px;
@@ -183,4 +183,73 @@ h2 {
     padding: 10px;
 }
 /**ABOUT**/
+.about {
+    display: grid;
+    grid-template-areas: 
+    "company"
+    "info"
+    "cards"
+    "cta";
+}
+
+.about h1 {
+    grid-area: company;
+}
+
+.about .about-info {
+    grid-area: info;
+}
+
+.about .cards {
+    grid-area: cards;
+}
+
+.about .call-to-action {
+    grid-area: cta;
+}
+
+#cards article {
+    background-color: var(--dialog-color);
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+    border: solid 3px var(--body-text-color);
+    border-radius: 6px;
+    color: var(--body-color);
+}
+
+#cards article:nth-child(odd) {
+    background-color: var(--body-text-color);
+    border: solid 3px var(--header-color);
+    color: var(--header-text-color);
+}
+
+#cards article h3 {
+    background-color: var(--body-color);
+    color: var(--body-text-color);
+    margin: 10px;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.about .about-info, .about .call-to-action {
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+    background-color: var(--dialog-color);
+    border: solid 3px var(--body-text-color);
+    border-radius: 6px;
+}
+
+.about .call-to-action a {
+    text-decoration: none;
+    color: var(--header-text-color);
+}
+
+.about .call-to-action a:hover {
+    background-color: var(--body-color);
+    color: var(--body-text-color);
+    border-radius: 6px;
+    padding: 10px;
+}
 /**JOIN**/

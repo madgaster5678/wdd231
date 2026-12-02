@@ -7,4 +7,17 @@
     .home .hero, .home .game-api {
         grid-column: 1/3;
     }
+
+    .about {
+        display: grid;
+        grid-template-areas: 
+        "company company"
+        "info cta"
+        "cards cards";
+    }
+
+    #cards {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
 }
