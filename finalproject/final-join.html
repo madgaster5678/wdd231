@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sparta Development Testing Join Page</title>
-    <meta name="description" content="">
+    <meta name="description" content="This is the join page of my final project. it contains a form to join and some modals to show more information">
     <meta name="author" content="Ammon Griner">
     <link rel="stylesheet" href="styles/small.css">
     <link rel="stylesheet" href="styles/medium.css">
     <link rel="stylesheet" href="styles/large.css">
-    <script src="scripts/finaljoin.js" defer></script>
+    <script type="module" src="scripts/finaljoin.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=BBH+Bogle&display=swap" rel="stylesheet">
@@ -19,7 +19,7 @@
     <link rel="icon" href="images/favicon.ico">
     <meta property="og:title" content="Sparta Development Testing Join">
     <meta property="og:description" content="Welcome to the join page for my final project. it contains a form and join information to allow visitors to join the company">
-    <meta property="og:image" content="">
+    <meta property="og:image" content="https://madgaster5678.github.io/finalproject/images/hero-img.webp">
     <meta property="og:url" content="https://madgaster5678.github.io/wdd231/finalproject/final-join.html">
 </head>
 <body>
@@ -36,7 +36,114 @@
         </ul>
     </nav>
     <main class="join">
-
+        <form method="get" action="final-thanks.html" id="join-form">
+            <h1>Join Our Team</h1>
+            <fieldset>
+                <legend>General Information</legend>
+                <label>First Name: <input type="text" name="fname" autocomplete="given-name" title="Your First Name" required></label>
+                <label>Last Name: <input type="text" name="lname" autocomplete="family-name" title="Your Last Name" required></label>
+                <label>Username: <input type="text" name="username" autocomplete="username" title="Your chosen username" required></label>
+                <label>Email: <input type="email" name="email" autocomplete="email" title="your email" placeholder="JohnSmith@email.com" required></label>
+                <label>Phone: <input type="tel" name="phone" autocomplete="tel" placeholder="(123)745-0154" required></label>
+            </fieldset>
+            <fieldset class="checkbox">
+                <legend>How Do you want to join? (Check all that apply)</legend>
+                <label><input type="checkbox" name="tester" value="ltest">Low-level Game Tester</label>
+                <label><input type="checkbox" name="tester" value="mtest">Medium-level Game Tester</label>
+                <label><input type="checkbox" name="tester" value="htest">High-level Game Tester</label>
+                <label><input type="checkbox" name="develop" value="lgame">Low-level Bug Test</label>
+                <label><input type="checkbox" name="develop" value="hgame">High-level Bug Test</label>
+            </fieldset>
+            <fieldset>
+                <legend>Reason</legend>
+                <label>Why do you want to join? (optional)<textarea name="reason" title="Your Reason for Joining"></textarea></label>
+            </fieldset>
+            <input type="hidden" name="timestamp" id="datetime">
+            <input type="submit" value="Join The Team">
+        </form>
+        <section>
+            <article>
+                <h2>Low-Level Game Tester</h2>
+                <a href="#ltest-modal">Learn More</a>
+            </article>
+            <article>
+                <h2>Medium-Level Game Tester</h2>
+                <a href="#mtest-modal">Learn More</a>
+            </article>
+            <article>
+                <h2>High-Level Game Tester</h2>
+                <a href="#htest-modal">Learn More</a>
+            </article>
+            <article>
+                <h2>Low-Level Bug Test</h2>
+                <a href="#lgame-modal">Learn More</a>
+            </article>
+            <article>
+                <h2>High-Level Bug Test</h2>
+                <a href="#hgame-modal">Learn More</a>
+            </article>
+            <dialog class="info-ltest" id="ltest-modal">
+                <h2>Low-Level Game Tester</h2>
+                <h3>Benefits:</h3>
+                <ul>
+                    <li>10% discount on our low-level and high-level bug test</li>
+                    <li>Choice of 2 low-level to medium-level testers</li>
+                </ul>
+                <h3>Cost:</h3>
+                <p>Free</p>
+                <button class="close-modal" aria-label="Close dialog">❌</button>
+            </dialog>
+            <dialog class="info-mtest" id="mtest-modal">
+                <h2>Medium-Level Game Tester</h2>
+                <h3>Benefits:</h3>
+                <ul>
+                    <li>Free use of our low-level bug test</li>
+                    <li>20% discount on high-level bug test</li>
+                    <li>Choice of 2 medium-level to high-level testers</li>
+                </ul>
+                <h3>Cost:</h3>
+                <p>$15 monthly</p>
+                <button class="close-modal" aria-label="Close dialog">❌</button>
+            </dialog>
+            <dialog class="info-htest" id="htest-modal">
+                <h2>High-Level Game Tester</h2>
+                <h3>Benefits:</h3>
+                <ul>
+                    <li>Free use of our low-level bug test</li>
+                    <li>40% discount on high-level bug test</li>
+                    <li>Choice of 2 high-level testers</li>
+                    <li>Option to join any high-level bug test</li>
+                </ul>
+                <h3>Cost:</h3>
+                <p>$30 monthly</p>
+                <button class="close-modal" aria-label="Close dialog">❌</button>
+            </dialog>
+            <dialog class="info-lgame" id="lgame-modal">
+                <h2>Low-Level Bug Test</h2>
+                <h3>Benefits:</h3>
+                <ul>
+                    <li>Provides basic test of game and gameplay for bugs</li>
+                    <li>Provides general feedback on bug types and general fixes</li>
+                    <li>Done by low-level to medium-level testers</li>
+                </ul>
+                <h3>Cost:</h3>
+                <p>$15</p>
+                <button class="close-modal" aria-label="Close dialog">❌</button>
+            </dialog>
+            <dialog class="info-hgame" id="hgame-modal">
+                <h2>High-Level Bug Test</h2>
+                <h3>Benefits:</h3>
+                <ul>
+                    <li>Provides long test of game and gameplay for bugs</li>
+                    <li>Provides detailed feedback of bug types</li>
+                    <li>Offers help in understanding bug causes and fixes</li>
+                    <li>Done by only our high-level testers</li>
+                </ul>
+                <h3>Cost:</h3>
+                <p>$50</p>
+                <button class="close-modal" aria-label="Close dialog">❌</button>
+            </dialog>
+        </section>
     </main>
     <footer>
         <p>&copy;<span id="currentyear"></span> 🐉 Ammon Griner 🐉 Tucson, Az</p>

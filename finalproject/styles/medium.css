@@ -20,4 +20,13 @@
         display: grid;
         grid-template-columns: 1fr 1fr;
     }
+
+    .join section {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .join section article:nth-child(5) {
+        grid-column: 1/3;
+    }
 }

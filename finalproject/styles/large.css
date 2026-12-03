@@ -139,4 +139,16 @@
     #cards article:nth-child(15) {
         grid-area: o;
     }
+
+    .join {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .join section {
+        display: grid;
+        align-items: start;
+        margin-top: 10px;
+        gap: 20px;
+    }
 }
