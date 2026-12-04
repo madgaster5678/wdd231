@@ -34,8 +34,12 @@ for (const develop of develops) {
     }
 }
 
+localStorage.setItem("username", params.get('username'));
+const savedUser = localStorage.getItem("username");
+
 document.querySelector('.thanks').innerHTML = `
 <h1>Here is What you submitted</h1>
+<p>Welcome Back, ${savedUser}</p>
 <p>Your Name: ${params.get('fname')} ${params.get('lname')}</p>
 <p>Your Email: ${params.get('email')}</p>
 <p>Your Username: ${params.get('username')}</p>
