@@ -37,6 +37,7 @@ header, footer {
 
 footer {
     text-align: center;
+    justify-content: space-between;
 }
 
 footer a {
@@ -371,4 +372,28 @@ h2, h1 {
 .thanks h1 {
     background-color: var(--header-color);
     text-align: center;
+}
+
+/**REFRENCES**/
+.reference {
+    background-color: var(--dialog-color);
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+}
+
+.reference p {
+    margin-bottom: 10px;
+}
+
+.reference a {
+    color: var(--header-text-color);
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.reference a:hover {
+    background-color: var(--header-color);
+    color: var(--body-text-color);
 }
